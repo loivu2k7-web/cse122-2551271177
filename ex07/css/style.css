@@ -1,0 +1,121 @@
+/* 1. Thiết lập chung và căn giữa khung trang */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 32px 16px;
+    min-height: 100vh;
+    background-color: #eef1f5;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* 2. Khung trang khuyến mãi */
+.khung-km {
+    max-width: 860px;
+    width: 100%;
+    background-color: #FFFFFF;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+/* 3. Dải tiêu đề chính (<header>) */
+.khung-km header {
+    background-color: #C8102E;
+    color: #FFFFFF;
+    padding: 14px;
+    text-align: center;
+}
+
+.khung-km header h1 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* 4. Dải tiêu đề phụ (.dai-phu) */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 7px;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+/* 5. Bố cục thân bài 2 cột có đường kẻ phân cách dọc 1px */
+.than-bai {
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+    gap: 24px;
+    padding: 24px 28px 32px;
+}
+
+.vach-chia {
+    background-color: #dcdcdc;
+    width: 1px;
+    height: 100%;
+}
+
+/* 6. Ảnh sản phẩm nổi góc phải trên của cột 1 */
+.anh-sp {
+    float: right;
+    width: 170px;
+    margin: 0 0 12px 14px;
+    border-radius: 4px;
+}
+
+/* 7. Tiêu đề các mục và danh sách nội dung */
+.muc {
+    margin-bottom: 18px;
+}
+
+.muc:last-child {
+    margin-bottom: 0;
+}
+
+.muc h2 {
+    color: #C8102E;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 8px;
+}
+
+.muc ul {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 14.5px;
+    line-height: 1.6;
+}
+
+.muc li {
+    margin-bottom: 6px;
+}
+
+.muc li:last-child {
+    margin-bottom: 0;
+}
+
+/* 8. Thích ứng màn hình nhỏ (Responsive) */
+@media (max-width: 720px) {
+    .than-bai {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 20px;
+    }
+
+    .vach-chia {
+        width: 100%;
+        height: 1px;
+    }
+
+    .anh-sp {
+        width: 140px;
+    }
+}
