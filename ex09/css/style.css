@@ -1,0 +1,166 @@
+/* 1. Thiết lập chung và căn giữa thẻ CV */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 36px 16px;
+    min-height: 100vh;
+    background-color: #eef3f9;
+    color: #1e293b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. Khung thẻ CV 2 cột bo góc, đổ bóng */
+.the-cv {
+    max-width: 860px;
+    width: 100%;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(13, 63, 122, 0.12);
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+}
+
+/* 3. Cột thông tin trái (nền xanh chuyển sắc) */
+.cot-trai {
+    background: linear-gradient(180deg, #1565C0, #0d3f7a);
+    color: #FFFFFF;
+    padding: 36px 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 4. Vòng tròn ảnh đại diện chữ viết tắt (Initials Avatar) */
+.avatar {
+    width: 110px;
+    height: 110px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    font-size: 36px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.cot-trai h1 {
+    font-size: 22px;
+    margin: 0 0 6px;
+    text-align: center;
+}
+
+.chuc-danh {
+    font-size: 14px;
+    color: #dbeafe;
+    margin: 0 0 28px;
+    text-align: center;
+}
+
+/* 5. Danh sách thông tin liên hệ căn trái */
+.danh-sach-lien-he {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-size: 14px;
+    line-height: 2.1;
+}
+
+.danh-sach-lien-he li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.bieu-tuong {
+    width: 16px;
+    text-align: center;
+    display: inline-block;
+}
+
+/* 6. Cột nội dung chi tiết bên phải */
+.cot-phai {
+    padding: 32px 36px;
+    background-color: #FFFFFF;
+}
+
+.muc-cv {
+    margin-bottom: 22px;
+}
+
+.muc-cv:last-child {
+    margin-bottom: 0;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 17px;
+    margin: 0 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #e3ebf5;
+}
+
+.muc-cv p {
+    margin: 0;
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: #334155;
+}
+
+/* 7. Danh sách thẻ kỹ năng dạng viên thuốc (Chip) */
+.danh-sach-ky-nang {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.danh-sach-ky-nang li {
+    background-color: #e3f0ff;
+    color: #0d3f7a;
+    font-size: 13.5px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 999px;
+}
+
+/* 8. Các liên kết ở cuối CV */
+.lien-ket a {
+    color: #1565C0;
+    text-decoration: underline;
+    font-size: 14.5px;
+}
+
+.lien-ket a:hover {
+    color: #0d3f7a;
+}
+
+/* 9. Thích ứng màn hình nhỏ (Responsive) */
+@media (max-width: 720px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        padding: 28px 20px;
+    }
+
+    .danh-sach-lien-he {
+        max-width: 240px;
+    }
+
+    .cot-phai {
+        padding: 24px 20px;
+    }
+}
