@@ -1,0 +1,169 @@
+/* 1. Thiết lập chung và căn giữa khung form */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 36px 16px;
+    min-height: 100vh;
+    background-color: #f1f5f9;
+    color: #334155;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 2. Khung thẻ Form bo góc, đổ bóng */
+.the-form {
+    max-width: 660px;
+    width: 100%;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.1);
+    overflow: hidden;
+}
+
+/* 3. Đầu thẻ Form nền xanh cổ vịt đậm */
+.the-form header {
+    background-color: #0f766e;
+    color: #FFFFFF;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 14px;
+    color: #ccfbf1;
+}
+
+/* 4. Thân biểu mẫu và lưới 2 cột */
+.noi-dung-form {
+    padding: 24px 26px 28px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.truong-nhap {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.dong-2-cot .truong-nhap {
+    margin-bottom: 0;
+}
+
+/* 5. Nhãn và các ô nhập liệu */
+.truong-nhap label {
+    font-size: 13.5px;
+    font-weight: bold;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.truong-nhap input,
+.truong-nhap select,
+.truong-nhap textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-family: inherit;
+    font-size: 14px;
+    color: #0f172a;
+    background-color: #FFFFFF;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.truong-nhap input:focus,
+.truong-nhap select:focus,
+.truong-nhap textarea:focus {
+    border-color: #0f766e;
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
+}
+
+.truong-nhap textarea {
+    resize: vertical;
+}
+
+/* 6. Hộp kiểm Checkbox */
+.dong-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 4px 0 20px;
+}
+
+.dong-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #0f766e;
+    cursor: pointer;
+}
+
+.dong-checkbox label {
+    font-size: 14px;
+    color: #334155;
+    cursor: pointer;
+}
+
+/* 7. Cặp nút Submit / Reset */
+.nhom-nut {
+    display: flex;
+    gap: 12px;
+}
+
+.nhom-nut button {
+    padding: 10px 20px;
+    font-size: 14.5px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nut-gui {
+    background-color: #0f766e;
+    color: #FFFFFF;
+}
+
+.nut-gui:hover {
+    background-color: #115e59;
+}
+
+.nut-nhap-lai {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.nut-nhap-lai:hover {
+    background-color: #cbd5e1;
+}
+
+/* 8. Thích ứng màn hình nhỏ (Responsive) */
+@media (max-width: 600px) {
+    .the-form header,
+    .noi-dung-form {
+        padding: 18px 20px;
+    }
+
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+}
