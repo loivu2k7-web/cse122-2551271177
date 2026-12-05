@@ -1,34 +1,35 @@
-/* 1. Thiết lập chung và căn giữa khung trang */
 * {
     box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    margin: 0;
-    padding: 32px 16px;
     min-height: 100vh;
-    background-color: #eef1f5;
-    color: #333333;
+    margin: 0;
+    padding: 16px;
     display: flex;
     justify-content: center;
     align-items: flex-start;
-}
-
-/* 2. Khung trang khuyến mãi */
-.khung-km {
-    max-width: 860px;
-    width: 100%;
     background-color: #FFFFFF;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-    overflow: hidden;
+    color: #222222;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
-/* 3. Dải tiêu đề chính (<header>) */
+.khung-km {
+    width: 100%;
+    max-width: 860px;
+    padding: 16px;
+    background-color: #eef1f5;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+.noi-dung {
+    background-color: #FFFFFF;
+}
+
 .khung-km header {
+    padding: 14px;
     background-color: #C8102E;
     color: #FFFFFF;
-    padding: 14px;
     text-align: center;
 }
 
@@ -38,42 +39,40 @@ body {
     font-weight: bold;
 }
 
-/* 4. Dải tiêu đề phụ (.dai-phu) */
 .dai-phu {
+    padding: 7px;
     background-color: #FBE3E8;
     color: #C8102E;
-    font-weight: 700;
     font-size: 16px;
-    padding: 7px;
-    text-align: center;
+    font-weight: 700;
     letter-spacing: 0.5px;
+    text-align: center;
 }
 
-/* 5. Bố cục thân bài 2 cột có đường kẻ phân cách dọc 1px */
 .than-bai {
+    padding: 20px 20px 32px;
+}
+
+.hang-tren {
     display: grid;
     grid-template-columns: 1fr 1px 1fr;
-    gap: 24px;
-    padding: 24px 28px 32px;
+    gap: 20px;
 }
 
 .vach-chia {
-    background-color: #dcdcdc;
     width: 1px;
-    height: 100%;
+    min-height: 270px;
+    background-color: #dcdcdc;
 }
 
-/* 6. Ảnh sản phẩm nổi góc phải trên của cột 1 */
 .anh-sp {
     float: right;
     width: 170px;
-    margin: 0 0 12px 14px;
-    border-radius: 4px;
+    margin: 0 0 10px 14px;
 }
 
-/* 7. Tiêu đề các mục và danh sách nội dung */
 .muc {
-    margin-bottom: 18px;
+    margin-bottom: 16px;
 }
 
 .muc:last-child {
@@ -81,38 +80,54 @@ body {
 }
 
 .muc h2 {
-    color: #C8102E;
-    font-size: 16px;
-    font-weight: bold;
     margin: 0 0 8px;
+    color: #C8102E;
+    font-size: 15.5px;
+    font-weight: bold;
 }
 
 .muc ul {
     margin: 0;
     padding-left: 20px;
-    font-size: 14.5px;
+    font-size: 14px;
     line-height: 1.6;
 }
 
 .muc li {
-    margin-bottom: 6px;
+    margin-bottom: 5px;
 }
 
 .muc li:last-child {
     margin-bottom: 0;
 }
 
-/* 8. Thích ứng màn hình nhỏ (Responsive) */
+.hang-duoi {
+    max-width: 48%;
+    margin-top: 18px;
+}
+
 @media (max-width: 720px) {
+    .khung-km {
+        padding: 12px;
+    }
+
     .than-bai {
-        grid-template-columns: 1fr;
-        gap: 18px;
         padding: 20px;
     }
 
+    .hang-tren {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .cot-trai-trong,
     .vach-chia {
-        width: 100%;
-        height: 1px;
+        display: none;
+    }
+
+    .hang-duoi {
+        max-width: 100%;
+        margin-top: 20px;
     }
 
     .anh-sp {
