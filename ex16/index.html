@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) bằng JavaScript - CSE122">
+    <title>Bài 16 - Danh sách việc cần làm (To-do List)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="todo-card">
+        <header class="todo-header">
+            <h1>Danh sách việc cần làm</h1>
+            <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+        </header>
+
+        <section class="todo-body" aria-label="Quản lý công việc">
+            <form id="todo-form" class="todo-form">
+                <label for="todo-input" class="sr-only">Nhập công việc mới</label>
+                <input type="text" id="todo-input" placeholder="Hoàn thành bài tập Lập trình Web" autocomplete="off">
+                <button type="submit" class="btn-add">Thêm</button>
+            </form>
+
+            <ul id="todo-list" class="todo-list" aria-live="polite"></ul>
+
+            <p id="todo-counter" class="todo-counter">Còn 0 việc chưa hoàn thành</p>
+        </section>
+
+        <footer class="todo-footer">
+            <p>Bài 16 · CSE122 · Vũ Đức Lợi – 2551271177</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
