@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 17 - Kiểm tra dữ liệu biểu mẫu đăng ký tài khoản bằng JavaScript - CSE122">
+    <title>Bài 17 - Kiểm tra biểu mẫu bằng JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="form-card">
+        <header class="form-header">
+            <h1>Đăng ký tài khoản</h1>
+            <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+        </header>
+
+        <form id="register-form" novalidate>
+            <div class="field-group">
+                <label for="fullname">Họ và tên</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Nguyễn Văn An" autocomplete="name">
+                <p class="feedback" id="fullname-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="an.nv@tlu.edu.vn" autocomplete="email">
+                <p class="feedback" id="email-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" placeholder="Tối thiểu 6 ký tự" autocomplete="new-password">
+                <p class="feedback" id="password-feedback" aria-live="polite"></p>
+            </div>
+
+            <div class="field-group">
+                <label for="confirm-password">Xác nhận mật khẩu</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Nhập lại mật khẩu" autocomplete="new-password">
+                <p class="feedback" id="confirm-feedback" aria-live="polite"></p>
+            </div>
+
+            <button type="submit" class="btn-submit">Đăng ký</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+
+        <footer class="form-footer">
+            <p>Bài 17 · CSE122 · Vũ Đức Lợi – 2551271177</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
