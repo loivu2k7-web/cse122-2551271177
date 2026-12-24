@@ -1,0 +1,124 @@
+/* Bài 13 - Đồng hồ số điện tử thời gian thực */
+
+:root {
+    --bg-page: #f1f5f9;
+    --bg-clock: #000000;
+    --bg-card: #ffffff;
+    --color-greeting: #c62828;
+    --color-text: #1e293b;
+    --color-muted: #64748b;
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background-color: var(--bg-page);
+    color: var(--color-text);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.clock-wrapper {
+    width: 100%;
+    max-width: 520px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 22px;
+    color: var(--color-text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.clock-display {
+    width: 100%;
+    background-color: var(--bg-clock);
+    border-radius: 14px;
+    padding: 28px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    box-shadow: var(--shadow-card);
+}
+
+.clock-display img {
+    height: 52px;
+    width: auto;
+    display: block;
+}
+
+.clock-display img.colon {
+    transition: opacity 0.2s ease;
+}
+
+.clock-display img.colon.dim {
+    opacity: 0.25;
+}
+
+.greeting-box {
+    width: 100%;
+    background-color: var(--bg-card);
+    border-radius: 14px;
+    padding: 20px 24px;
+    text-align: center;
+    box-shadow: var(--shadow-card);
+}
+
+.greeting-text {
+    margin: 0;
+    font-size: 38px;
+    font-weight: 600;
+    color: var(--color-greeting);
+}
+
+.date-text {
+    margin: 8px 0 0;
+    font-size: 15px;
+    color: var(--color-muted);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--color-muted);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 480px) {
+    .clock-display {
+        padding: 20px 10px;
+        gap: 3px;
+    }
+
+    .clock-display img {
+        height: 40px;
+    }
+
+    .greeting-text {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0f172a;
+        --bg-card: #1e293b;
+        --color-greeting: #ef5350;
+        --color-text: #e2e8f0;
+        --color-muted: #94a3b8;
+    }
+}
