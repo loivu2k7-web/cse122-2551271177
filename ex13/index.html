@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 13 - Đồng hồ số điện tử thời gian thực bằng JavaScript setInterval - CSE122">
+    <title>Bài 13 - Đồng hồ số điện tử thời gian thực</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="clock-wrapper">
+        <header class="page-header">
+            <h1>Đồng hồ số điện tử</h1>
+        </header>
+
+        <section class="clock-display" aria-label="Đồng hồ thời gian thực" aria-live="off">
+            <img id="hour-tens" src="images/00.svg" alt="Hàng chục giờ" width="36" height="52">
+            <img id="hour-ones" src="images/00.svg" alt="Hàng đơn vị giờ" width="36" height="52">
+            <img class="colon" src="images/colon.svg" alt="Hai chấm" width="18" height="52">
+            <img id="min-tens" src="images/00.svg" alt="Hàng chục phút" width="36" height="52">
+            <img id="min-ones" src="images/00.svg" alt="Hàng đơn vị phút" width="36" height="52">
+            <img class="colon" src="images/colon.svg" alt="Hai chấm" width="18" height="52">
+            <img id="sec-tens" src="images/00.svg" alt="Hàng chục giây" width="36" height="52">
+            <img id="sec-ones" src="images/00.svg" alt="Hàng đơn vị giây" width="36" height="52">
+        </section>
+
+        <section class="greeting-box" aria-live="polite">
+            <p id="greeting-text" class="greeting-text">Chào buổi sáng</p>
+            <p id="date-text" class="date-text"></p>
+        </section>
+
+        <footer class="page-footer">
+            <p>Bài 13 · CSE122 · Vũ Đức Lợi – 2551271177</p>
+        </footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
