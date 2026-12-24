@@ -1,0 +1,159 @@
+/* Bài 15 - Ứng dụng Máy tính bỏ túi đơn giản */
+
+:root {
+    --bg-page: #e2e8f0;
+    --calc-bg: #111827;
+    --screen-bg: #022c22;
+    --screen-text: #4ade80;
+    --btn-num-bg: #25313f;
+    --btn-num-text: #e5e7eb;
+    --btn-op-bg: #0d6efd;
+    --btn-equal-bg: #16a34a;
+    --btn-clear-bg: #dc2626;
+    --text-page: #1e293b;
+    --text-muted: #64748b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background-color: var(--bg-page);
+    color: var(--text-page);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.page {
+    width: 100%;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.calculator {
+    width: 100%;
+    background-color: var(--calc-bg);
+    padding: 20px;
+    border-radius: 16px;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.3);
+}
+
+.display {
+    background-color: var(--screen-bg);
+    color: var(--screen-text);
+    border-radius: 10px;
+    padding: 18px 16px;
+    text-align: right;
+    margin-bottom: 18px;
+    min-height: 98px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: "Courier New", Consolas, monospace;
+    overflow: hidden;
+}
+
+.expression {
+    font-size: 16px;
+    opacity: 0.85;
+    min-height: 22px;
+    word-break: break-all;
+}
+
+.result {
+    font-size: 38px;
+    font-weight: bold;
+    line-height: 1.15;
+    word-break: break-all;
+}
+
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 56px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s ease, filter 0.15s ease;
+}
+
+.btn:hover {
+    filter: brightness(1.12);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+.btn-num {
+    background-color: var(--btn-num-bg);
+    color: var(--btn-num-text);
+}
+
+.btn-op {
+    background-color: var(--btn-op-bg);
+    color: #ffffff;
+}
+
+.btn-clear {
+    background-color: var(--btn-clear-bg);
+    color: #ffffff;
+}
+
+.btn-equal {
+    background-color: var(--btn-equal-bg);
+    color: #ffffff;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+.page-footer p {
+    margin: 0;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 14px;
+    }
+
+    .btn {
+        height: 48px;
+        font-size: 18px;
+    }
+
+    .result {
+        font-size: 32px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg-page: #0b1120;
+        --text-page: #e2e8f0;
+        --text-muted: #94a3b8;
+    }
+}
