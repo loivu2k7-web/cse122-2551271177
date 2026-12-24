@@ -1,0 +1,202 @@
+/* Bài 12 - Ứng dụng In lịch tờ theo Ngày - Tháng - Năm */
+
+:root {
+    --mau-do: #C62828;
+    --mau-xanh: #1565C0;
+    --mau-xanh-dam: #0D47A1;
+    --nen-khung: rgba(255, 255, 255, 0.94);
+    --nen-to-lich: #FFFFFF;
+    --vien-to-lich: #CCCCCC;
+    --chu-chinh: #263238;
+    --chu-phu: #607D8B;
+    --nen-nut: #546E7A;
+    --nen-nut-hover: #37474F;
+    --nen-o-nhap: #FFFFFF;
+    --vien-o-nhap: #B0BEC5;
+    --bong-do: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px 16px;
+    background-color: #E3F2FD;
+    background-image: url("../images/background.png");
+    background-repeat: repeat;
+    color: var(--chu-chinh);
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Khung chính */
+.khung-bai {
+    width: 420px;
+    max-width: 100%;
+    padding: 24px;
+    background: var(--nen-khung);
+    border-radius: 10px;
+    box-shadow: var(--bong-do);
+}
+
+.tieu-de {
+    margin: 0 0 16px;
+    font-size: 20px;
+    text-align: center;
+    color: var(--mau-xanh);
+}
+
+/* Tờ lịch bloc */
+.tolich {
+    padding: 20px 16px;
+    text-align: center;
+    background: var(--nen-to-lich);
+    border: 1px solid var(--vien-to-lich);
+    border-radius: 10px;
+}
+
+.nam {
+    font-size: 14px;
+    color: var(--mau-do);
+}
+
+.thang {
+    font-size: 18px;
+    color: var(--mau-xanh);
+}
+
+.ngay {
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.2;
+    color: var(--mau-do);
+}
+
+.thu {
+    font-size: 18px;
+    color: var(--mau-xanh);
+}
+
+/* Lời chào */
+.chao {
+    margin: 16px 0;
+    font-size: 17px;
+    font-style: italic;
+    text-align: center;
+    color: var(--mau-do);
+}
+
+/* Biểu mẫu tra cứu */
+.form-lich {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 12px;
+    border: 2px solid var(--mau-xanh);
+    border-radius: 8px;
+}
+
+.o-nhap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.o-nhap label {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.o-nhap input {
+    width: 72px;
+    padding: 6px 4px;
+    font-size: 15px;
+    text-align: center;
+    color: var(--chu-chinh);
+    background: var(--nen-o-nhap);
+    border: 1px solid var(--vien-o-nhap);
+    border-radius: 4px;
+}
+
+.o-nhap input:focus {
+    outline: 2px solid var(--mau-xanh);
+    outline-offset: 1px;
+}
+
+.o-nhap input.loi {
+    border-color: var(--mau-do);
+}
+
+.nut-in {
+    align-self: flex-end;
+    padding: 8px 14px;
+    font-size: 15px;
+    color: #FFFFFF;
+    background: var(--nen-nut);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.nut-in:hover,
+.nut-in:focus-visible {
+    background: var(--nen-nut-hover);
+}
+
+.thong-bao-loi {
+    min-height: 1.2em;
+    margin: 10px 0 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    text-align: center;
+    color: var(--mau-do);
+}
+
+.chan-trang p {
+    margin: 8px 0 0;
+    font-size: 12px;
+    text-align: center;
+    color: var(--chu-phu);
+}
+
+/* Responsive: màn hình điện thoại */
+@media (max-width: 480px) {
+    .khung-bai {
+        padding: 16px;
+    }
+
+    .form-lich {
+        flex-wrap: wrap;
+    }
+
+    .o-nhap input {
+        width: 64px;
+    }
+
+    .nut-in {
+        width: 100%;
+    }
+}
+
+/* Chế độ tối theo hệ điều hành — giữ nguyên ảnh nền sáng của đề */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --mau-do: #EF5350;
+        --mau-xanh: #64B5F6;
+        --nen-khung: rgba(15, 23, 42, 0.95);
+        --nen-to-lich: #1E293B;
+        --vien-to-lich: #475569;
+        --chu-chinh: #E2E8F0;
+        --chu-phu: #94A3B8;
+        --nen-o-nhap: #0F172A;
+        --vien-o-nhap: #475569;
+    }
+}
