@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 21 - Bố cục cổng thông tin 4 vùng với CSS Grid Areas - CSE122">
+    <title>Bài 21 - Hệ thống bài tập Lập trình Web (CSS Grid 4 vùng)</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="portal-layout">
+        <header class="portal-banner">
+            <img src="images/logo.png" alt="Logo Trung tâm Tin học TLU" width="44" height="44">
+            <h1>Hệ thống bài tập Lập trình Web</h1>
+        </header>
+
+        <nav class="portal-sidebar" aria-label="Danh mục bài học">
+            <ul id="sidebar-menu">
+                <li><button type="button" class="menu-btn active" data-topic="html">Ngôn ngữ HTML</button></li>
+                <li><button type="button" class="menu-btn" data-topic="js">Ngôn ngữ JavaScript</button></li>
+                <li><button type="button" class="menu-btn" data-topic="obj">Các đối tượng trong JavaScript</button></li>
+                <li><button type="button" class="menu-btn" data-topic="css">CSS và bố cục hiện đại</button></li>
+            </ul>
+        </nav>
+
+        <main class="portal-main">
+            <h2 id="topic-title">Bài tập HTML cơ bản</h2>
+
+            <section class="sub-menu-box" aria-label="Menu con">
+                <ul id="sub-menu-list">
+                    <li>Đảo chuỗi</li>
+                    <li>Phân tích chuỗi</li>
+                    <li>Tìm và thay thế</li>
+                </ul>
+            </section>
+
+            <article class="content-card" id="topic-content">
+                <p>Thiết kế trang web có nội dung như sau:</p>
+                <p class="center-sample">
+                    Trung Tâm Tin học – ĐH KHTN<br>
+                    Chào mừng các bạn đến với ngôn ngữ HTML
+                </p>
+            </article>
+        </main>
+
+        <aside class="portal-ads" aria-label="Quảng cáo">
+            <img src="images/ad-1.png" alt="Quảng cáo Tưng bừng cảm hứng" width="130" height="180">
+            <img src="images/ad-2.png" alt="Quảng cáo Hành trình Mobile" width="136" height="210">
+        </aside>
+
+        <footer class="portal-footer">
+            <p>Bài 21 · CSE122 · Vũ Đức Lợi – 2551271177</p>
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
