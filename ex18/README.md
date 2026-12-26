@@ -27,6 +27,7 @@ ex18/
 ├── screenshots/
 │   ├── demo.png
 │   └── demo-dark.png
+├── package.json
 └── README.md
 ```
 
