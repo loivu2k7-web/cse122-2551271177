@@ -1,0 +1,19 @@
+{
+  "name": "cse122-2551271177-ex16",
+  "version": "1.0.0",
+  "description": "Bài 16 - Ứng dụng Quản lý danh sách việc cần làm (To-do List) (CSE122)",
+  "private": true,
+  "author": "Vũ Đức Lợi (2551271177)",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes live-server --port=5500"
+  },
+  "keywords": [
+    "html5",
+    "css3",
+    "javascript",
+    "todo",
+    "cse122"
+  ]
+}
