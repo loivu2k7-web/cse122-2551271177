@@ -31,6 +31,7 @@ ex12/
 ├── screenshots/
 │   ├── demo.png        # Ảnh giao diện Sáng
 │   └── demo-dark.png   # Ảnh giao diện Tối
+├── package.json
 └── README.md
 ```
 
