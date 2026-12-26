@@ -1,0 +1,63 @@
+/* Bài 29 - Bảng dữ liệu & Phân trang (Bootstrap 5) */
+
+:root {
+    --page-bg: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #212529;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+.table-card {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+@media (max-width: 576px) {
+    .table-card {
+        padding: 1rem !important;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --text-main: #e2e8f0;
+    }
+
+    .table-card {
+        background-color: var(--card-bg) !important;
+        color: var(--text-main);
+    }
+
+    .table {
+        --bs-table-bg: #1e293b;
+        --bs-table-striped-bg: #273449;
+        --bs-table-hover-bg: #334155;
+        --bs-table-color: #e2e8f0;
+        --bs-table-striped-color: #e2e8f0;
+        --bs-table-hover-color: #ffffff;
+        --bs-table-border-color: #334155;
+    }
+
+    .page-link {
+        background-color: #1e293b;
+        border-color: #334155;
+        color: #e2e8f0;
+    }
+
+    .page-item.disabled .page-link {
+        background-color: #0f172a;
+        border-color: #334155;
+        color: #64748b;
+    }
+}
