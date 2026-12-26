@@ -1,0 +1,137 @@
+/* Bài 22 - Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS */
+
+:root {
+    --nen: #f8fafc;
+    --chu: #0f172a;
+    --chu-phu: #475569;
+    --the: #ffffff;
+    --vien: #cbd5e1;
+    --nhan: #2563eb;
+    --nut-gat: #2563eb;
+}
+
+body.toi {
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --chu-phu: #94a3b8;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+    --nut-gat: #60a5fa;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+    background-color: var(--nen);
+    color: var(--chu);
+    font-family: Arial, Helvetica, sans-serif;
+    transition: background-color 0.35s ease, color 0.35s ease;
+}
+
+.theme-wrapper {
+    width: 100%;
+    max-width: 780px;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.top-bar h1 {
+    margin: 0;
+    font-size: 28px;
+    color: var(--chu);
+}
+
+.toggle-switch {
+    position: relative;
+    width: 60px;
+    height: 32px;
+    padding: 0;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--nut-gat);
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.toggle-thumb {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    transition: transform 0.3s ease;
+}
+
+body.toi .toggle-thumb {
+    transform: translateX(28px);
+}
+
+.cards {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.info-card {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    padding: 20px 22px;
+    transition: background-color 0.35s ease, border-color 0.35s ease;
+}
+
+.info-card h2 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: var(--nhan);
+}
+
+.info-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.info-card code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 14px;
+}
+
+.theme-status {
+    margin: 18px 0 0;
+    font-size: 14px;
+    color: var(--chu-phu);
+}
+
+.page-footer p {
+    margin: 24px 0 0;
+    text-align: center;
+    font-size: 13px;
+    color: var(--chu-phu);
+}
+
+@media (max-width: 480px) {
+    .top-bar h1 {
+        font-size: 22px;
+    }
+
+    .info-card {
+        padding: 16px;
+    }
+}
