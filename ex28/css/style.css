@@ -1,0 +1,52 @@
+/* Bài 28 - Carousel & Tabs (Bootstrap 5) */
+
+:root {
+    --page-bg: #f8fafc;
+    --panel-bg: #ffffff;
+    --text-main: #1e293b;
+}
+
+body {
+    background-color: var(--page-bg);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+.slide-img {
+    height: 340px;
+    object-fit: cover;
+}
+
+.caption-glass {
+    background: rgba(0, 0, 0, 0.52);
+    border-radius: 10px;
+    padding: 12px 18px;
+}
+
+@media (max-width: 576px) {
+    .slide-img {
+        height: 230px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --panel-bg: #1e293b;
+        --text-main: #e2e8f0;
+    }
+
+    .tab-content {
+        background-color: var(--panel-bg) !important;
+        border-color: #334155 !important;
+        color: var(--text-main);
+    }
+
+    .text-primary {
+        color: #60a5fa !important;
+    }
+
+    .nav-pills .nav-link:not(.active) {
+        color: #93c5fd;
+    }
+}
