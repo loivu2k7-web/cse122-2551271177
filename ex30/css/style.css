@@ -1,0 +1,61 @@
+/* Bài 30 - Bảng điều khiển (Bootstrap 5 Dashboard) */
+
+:root {
+    --page-bg: #f1f5f9;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+}
+
+body {
+    margin: 0;
+    background-color: var(--page-bg);
+    color: var(--text-main);
+}
+
+.dashboard-layout {
+    min-height: 100vh;
+    display: flex;
+}
+
+.sidebar {
+    width: 230px;
+    flex-shrink: 0;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.progress-thin {
+    height: 6px;
+}
+
+@media (max-width: 768px) {
+    .dashboard-layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0f172a;
+        --card-bg: #1e293b;
+        --text-main: #e2e8f0;
+    }
+
+    .card,
+    .list-group-item {
+        background-color: var(--card-bg);
+        color: var(--text-main);
+        border-color: #334155;
+    }
+
+    .text-secondary {
+        color: #94a3b8 !important;
+    }
+}
