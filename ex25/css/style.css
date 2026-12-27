@@ -1,12 +1,15 @@
-/* Bài 25 - Trang du lịch với Bootstrap 5 Navbar & Grid */
+/* Bài 25 - Trang du lịch với Bootstrap 6 Navbar & Grid */
 
 :root {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f4f6f9;
     --card-bg: #ffffff;
     --text-main: #212529;
+    --focus-ring: #0d6efd;
 }
 
 body {
+    font-family: var(--font-sans);
     background-color: var(--page-bg);
     color: var(--text-main);
     min-height: 100vh;
@@ -31,9 +34,29 @@ main {
     transform: translateY(-4px);
 }
 
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
 @media (max-width: 576px) {
     .hero-box {
         padding: 2rem 1.25rem !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+
+    .card:hover {
+        transform: none;
     }
 }
 
@@ -42,6 +65,7 @@ main {
         --page-bg: #0f172a;
         --card-bg: #1e293b;
         --text-main: #e2e8f0;
+        --focus-ring: #60a5fa;
     }
 
     .hero-box,
