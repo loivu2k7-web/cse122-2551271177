@@ -1,4 +1,4 @@
-// Bài 28 - Theo dõi trạng thái Carousel và Tabs cập nhật aria-live
+// Bài 28 - Theo dõi trạng thái Carousel và Tabs cập nhật aria-live (ES6+)
 
 const carouselEl = document.getElementById('destinationCarousel');
 const tourTabsEl = document.getElementById('tourTabs');
@@ -9,19 +9,18 @@ let currentSpot = 'Vịnh Hạ Long';
 let currentSlideIndex = 1;
 let currentTabLabel = 'Giới thiệu';
 
-function updateStatus() {
-    statusEl.textContent =
-        'Đang xem: ' + currentSpot + ' (' + currentSlideIndex + '/' + slides.length + ') · Mục: ' + currentTabLabel;
-}
+const updateStatus = () => {
+    statusEl.textContent = `Đang xem: ${currentSpot} (${currentSlideIndex}/${slides.length}) · Mục: ${currentTabLabel}`;
+};
 
-carouselEl.addEventListener('slid.bs.carousel', function (event) {
+carouselEl.addEventListener('slid.bs.carousel', (event) => {
     const activeItem = event.relatedTarget;
     currentSlideIndex = event.to + 1;
-    currentSpot = (activeItem && activeItem.getAttribute('data-spot')) || 'Điểm đến';
+    currentSpot = activeItem?.getAttribute('data-spot') || 'Điểm đến';
     updateStatus();
 });
 
-tourTabsEl.addEventListener('shown.bs.tab', function (event) {
+tourTabsEl.addEventListener('shown.bs.tab', (event) => {
     currentTabLabel = event.target.textContent.trim();
     updateStatus();
 });
