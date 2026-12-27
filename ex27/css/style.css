@@ -33,6 +33,12 @@ button:focus-visible {
     outline-offset: 2px;
 }
 
+@media (max-width: 992px) {
+    .spot-img {
+        height: 170px;
+    }
+}
+
 @media (max-width: 576px) {
     .spot-img {
         height: 160px;
