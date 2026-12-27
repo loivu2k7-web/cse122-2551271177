@@ -1,12 +1,15 @@
-/* Bài 28 - Carousel & Tabs (Bootstrap 5) */
+/* Bài 28 - Carousel & Tabs (Bootstrap 6) */
 
 :root {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f8fafc;
     --panel-bg: #ffffff;
     --text-main: #1e293b;
+    --focus-ring: #0d6efd;
 }
 
 body {
+    font-family: var(--font-sans);
     background-color: var(--page-bg);
     color: var(--text-main);
     min-height: 100vh;
@@ -23,9 +26,23 @@ body {
     padding: 12px 18px;
 }
 
+button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
 @media (max-width: 576px) {
     .slide-img {
         height: 230px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
 
@@ -34,6 +51,7 @@ body {
         --page-bg: #0f172a;
         --panel-bg: #1e293b;
         --text-main: #e2e8f0;
+        --focus-ring: #60a5fa;
     }
 
     .tab-content {
