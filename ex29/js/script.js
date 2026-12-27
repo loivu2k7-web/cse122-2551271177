@@ -1,4 +1,4 @@
-// Bài 29 - Phân trang dữ liệu sinh viên tương tác
+// Bài 29 - Phân trang dữ liệu sinh viên tương tác (ES6+)
 
 const STUDENTS = [
     { id: '2551271177', name: 'Vũ Đức Lợi', cls: '67CNTT1', score: 8.8 },
@@ -25,48 +25,46 @@ let currentPage = 1;
 const tbody = document.getElementById('student-tbody');
 const paginationEl = document.getElementById('pagination');
 
-function renderTable(page) {
+const renderPagination = () => {
+    const prevDisabled = currentPage === 1 ? ' disabled' : '';
+    const nextDisabled = currentPage === totalPages ? ' disabled' : '';
+    const pageItems = Array.from({ length: totalPages }, (_, index) => {
+        const page = index + 1;
+        const activeClass = page === currentPage ? ' active' : '';
+        return `<li class="page-item${activeClass}"><button type="button" class="page-link" data-page="${page}">${page}</button></li>`;
+    }).join('');
+
+    paginationEl.innerHTML =
+        `<li class="page-item${prevDisabled}"><button type="button" class="page-link" data-page="${currentPage - 1}" aria-label="Trang trước">&laquo;</button></li>` +
+        pageItems +
+        `<li class="page-item${nextDisabled}"><button type="button" class="page-link" data-page="${currentPage + 1}" aria-label="Trang sau">&raquo;</button></li>`;
+};
+
+const renderTable = (page) => {
     currentPage = page;
     const start = (page - 1) * PAGE_SIZE;
     const slice = STUDENTS.slice(start, start + PAGE_SIZE);
 
-    tbody.innerHTML = slice.map(function (sv, idx) {
+    tbody.innerHTML = slice.map((sv, idx) => {
         const passed = sv.score >= 6.0;
         const badgeClass = passed ? 'text-bg-success' : 'text-bg-warning';
         const statusText = passed ? 'Đạt' : 'Thi lại';
-        return '<tr>' +
-            '<td>' + (start + idx + 1) + '</td>' +
-            '<td>' + sv.id + '</td>' +
-            '<td>' + sv.name + '</td>' +
-            '<td>' + sv.cls + '</td>' +
-            '<td class="text-center fw-semibold">' + sv.score.toFixed(1) + '</td>' +
-            '<td><span class="badge ' + badgeClass + '">' + statusText + '</span></td>' +
-            '</tr>';
+        return `<tr>
+            <td>${start + idx + 1}</td>
+            <td>${sv.id}</td>
+            <td>${sv.name}</td>
+            <td>${sv.cls}</td>
+            <td class="text-center fw-semibold">${sv.score.toFixed(1)}</td>
+            <td><span class="badge ${badgeClass}">${statusText}</span></td>
+        </tr>`;
     }).join('');
 
     renderPagination();
-}
+};
 
-function renderPagination() {
-    let html = '<li class="page-item' + (currentPage === 1 ? ' disabled' : '') + '">' +
-        '<button type="button" class="page-link" data-page="' + (currentPage - 1) + '" aria-label="Trang trước">&laquo;</button></li>';
-
-    for (let p = 1; p <= totalPages; p++) {
-        html += '<li class="page-item' + (p === currentPage ? ' active' : '') + '">' +
-            '<button type="button" class="page-link" data-page="' + p + '">' + p + '</button></li>';
-    }
-
-    html += '<li class="page-item' + (currentPage === totalPages ? ' disabled' : '') + '">' +
-        '<button type="button" class="page-link" data-page="' + (currentPage + 1) + '" aria-label="Trang sau">&raquo;</button></li>';
-
-    paginationEl.innerHTML = html;
-}
-
-paginationEl.addEventListener('click', function (event) {
+paginationEl.addEventListener('click', (event) => {
     const btn = event.target.closest('button[data-page]');
-    if (!btn) {
-        return;
-    }
+    if (!btn) return;
     const next = Number(btn.getAttribute('data-page'));
     if (next >= 1 && next <= totalPages && next !== currentPage) {
         renderTable(next);
