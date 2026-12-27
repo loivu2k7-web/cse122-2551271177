@@ -31,6 +31,12 @@ button:focus-visible {
     outline-offset: 2px;
 }
 
+@media (max-width: 992px) {
+    .slide-img {
+        height: 290px;
+    }
+}
+
 @media (max-width: 576px) {
     .slide-img {
         height: 230px;
