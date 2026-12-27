@@ -1,12 +1,15 @@
-/* Bài 26 - Form đăng ký với Bootstrap 5 */
+/* Bài 26 - Form đăng ký với Bootstrap 6 */
 
 :root {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f1f5f9;
     --card-bg: #ffffff;
     --text-main: #212529;
+    --focus-ring: #198754;
 }
 
 body {
+    font-family: var(--font-sans);
     background-color: var(--page-bg);
     color: var(--text-main);
     min-height: 100vh;
@@ -18,9 +21,25 @@ body {
     overflow: hidden;
 }
 
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
 @media (max-width: 576px) {
     .card-body {
         padding: 1.25rem !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
     }
 }
 
@@ -29,6 +48,7 @@ body {
         --page-bg: #0f172a;
         --card-bg: #1e293b;
         --text-main: #e2e8f0;
+        --focus-ring: #4ade80;
     }
 
     .club-card {
