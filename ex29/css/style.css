@@ -1,12 +1,15 @@
-/* Bài 29 - Bảng dữ liệu & Phân trang (Bootstrap 5) */
+/* Bài 29 - Bảng dữ liệu & Phân trang (Bootstrap 6) */
 
 :root {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f8fafc;
     --card-bg: #ffffff;
     --text-main: #212529;
+    --focus-ring: #0d6efd;
 }
 
 body {
+    font-family: var(--font-sans);
     background-color: var(--page-bg);
     color: var(--text-main);
     min-height: 100vh;
@@ -15,6 +18,11 @@ body {
 .table-card {
     max-width: 960px;
     margin: 0 auto;
+}
+
+button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
 }
 
 @media (max-width: 576px) {
@@ -27,11 +35,21 @@ body {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     :root {
         --page-bg: #0f172a;
         --card-bg: #1e293b;
         --text-main: #e2e8f0;
+        --focus-ring: #60a5fa;
     }
 
     .table-card {
