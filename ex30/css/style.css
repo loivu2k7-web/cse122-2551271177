@@ -40,6 +40,12 @@ button:focus-visible {
     outline-offset: 2px;
 }
 
+@media (max-width: 992px) {
+    .sidebar {
+        width: 200px;
+    }
+}
+
 @media (max-width: 768px) {
     .dashboard-layout {
         flex-direction: column;
