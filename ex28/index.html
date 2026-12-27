@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bài 28 - Khám phá điểm đến với Bootstrap 5 Carousel và Tabs - CSE122">
-    <title>Bài 28 - Carousel &amp; Tabs (Bootstrap 5)</title>
+    <meta name="description" content="Bài 28 - Khám phá điểm đến với Bootstrap 6 Carousel và Tabs - CSE122">
+    <meta name="theme-color" content="#0d6efd">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <title>Bài 28 - Carousel &amp; Tabs (Bootstrap 6)</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -23,7 +25,7 @@
                 </div>
 
                 <div class="carousel-inner">
-                    <div class="carousel-item active">
+                    <div class="carousel-item active" data-spot="Vịnh Hạ Long">
                         <img src="images/1-vinh-ha-long.jpg" class="d-block w-100 slide-img" alt="Vịnh Hạ Long" width="960" height="340">
                         <div class="carousel-caption caption-glass">
                             <h2 class="h4 mb-1">Vịnh Hạ Long</h2>
@@ -31,7 +33,7 @@
                         </div>
                     </div>
 
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-spot="Hang Sơn Đoòng">
                         <img src="images/2-son-doong.jpg" class="d-block w-100 slide-img" alt="Hang Sơn Đoòng" width="960" height="340">
                         <div class="carousel-caption caption-glass">
                             <h2 class="h4 mb-1">Hang Sơn Đoòng</h2>
@@ -39,7 +41,7 @@
                         </div>
                     </div>
 
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-spot="Thác Bản Giốc">
                         <img src="images/3-thac-ban-gioc.jpg" class="d-block w-100 slide-img" alt="Thác Bản Giốc" width="960" height="340">
                         <div class="carousel-caption caption-glass">
                             <h2 class="h4 mb-1">Thác Bản Giốc</h2>
@@ -88,13 +90,18 @@
                     Giá trọn gói: <strong>2.850.000đ / khách</strong> (bao gồm xe đưa đón, khách sạn 4 sao, vé tham quan và các bữa ăn chính).
                 </div>
             </div>
+
+            <p id="carousel-status" class="text-center text-secondary small mt-3 mb-0" aria-live="polite">
+                Đang xem: Vịnh Hạ Long (1/3) · Mục: Giới thiệu
+            </p>
         </section>
 
         <footer class="text-center text-secondary small mt-4">
-            <p class="mb-0">Bài 28 · CSE122 · Vũ Đức Lợi – 2551271177</p>
+            <p class="mb-0">Bài 28 (Bootstrap 6) · CSE122 · Vũ Đức Lợi – 2551271177</p>
         </footer>
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
