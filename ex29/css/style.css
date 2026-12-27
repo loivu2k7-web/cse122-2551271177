@@ -25,6 +25,12 @@ button:focus-visible {
     outline-offset: 2px;
 }
 
+@media (max-width: 992px) {
+    .table-card {
+        max-width: 100%;
+    }
+}
+
 @media (max-width: 576px) {
     .table-card {
         padding: 1rem !important;
