@@ -28,6 +28,12 @@ select:focus-visible {
     outline-offset: 2px;
 }
 
+@media (max-width: 992px) {
+    .club-card {
+        max-width: 600px;
+    }
+}
+
 @media (max-width: 576px) {
     .card-body {
         padding: 1.25rem !important;
