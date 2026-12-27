@@ -1,13 +1,16 @@
-/* Bài 30 - Bảng điều khiển (Bootstrap 5 Dashboard) */
+/* Bài 30 - Bảng điều khiển (Bootstrap 6 Dashboard) */
 
 :root {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f1f5f9;
     --card-bg: #ffffff;
     --text-main: #1e293b;
+    --focus-ring: #0d6efd;
 }
 
 body {
     margin: 0;
+    font-family: var(--font-sans);
     background-color: var(--page-bg);
     color: var(--text-main);
 }
@@ -31,6 +34,12 @@ body {
     height: 6px;
 }
 
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--focus-ring);
+    outline-offset: 2px;
+}
+
 @media (max-width: 768px) {
     .dashboard-layout {
         flex-direction: column;
@@ -41,11 +50,21 @@ body {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     :root {
         --page-bg: #0f172a;
         --card-bg: #1e293b;
         --text-main: #e2e8f0;
+        --focus-ring: #60a5fa;
     }
 
     .card,
