@@ -1,4 +1,4 @@
-// Bài 27 - Cập nhật nội dung Modal theo địa danh được chọn và xác nhận đặt tour
+// Bài 27 - Cập nhật nội dung Modal theo địa danh được chọn và xác nhận đặt tour (ES6+)
 
 const spotModal = document.getElementById('spotModal');
 const modalTitle = document.getElementById('spotModalLabel');
@@ -9,21 +9,18 @@ const bookingToast = document.getElementById('booking-toast');
 
 let selectedSpot = '';
 
-spotModal.addEventListener('show.bs.modal', function (event) {
+spotModal.addEventListener('show.bs.modal', (event) => {
     const button = event.relatedTarget;
-    if (!button) {
-        return;
-    }
+    if (!button) return;
+
     selectedSpot = button.getAttribute('data-title') || 'địa danh này';
     modalTitle.textContent = selectedSpot;
     modalDesc.textContent = button.getAttribute('data-desc') || '';
     modalPrice.textContent = button.getAttribute('data-price') || '';
 });
 
-btnBookNow.addEventListener('click', function () {
-    if (!selectedSpot) {
-        return;
-    }
-    bookingToast.textContent = 'Đã ghi nhận yêu cầu đặt tour "' + selectedSpot + '". Chúng tôi sẽ liên hệ tư vấn sớm!';
+btnBookNow.addEventListener('click', () => {
+    if (!selectedSpot) return;
+    bookingToast.textContent = `Đã ghi nhận yêu cầu đặt tour "${selectedSpot}". Chúng tôi sẽ liên hệ tư vấn sớm!`;
     bookingToast.classList.remove('d-none');
 });
