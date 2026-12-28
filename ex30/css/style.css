@@ -1,9 +1,10 @@
-/* Bài 30 - Bảng điều khiển (Bootstrap 6 Dashboard) */
+/* Bài 30 - Bảng điều khiển (Bootstrap 6.0.0-alpha.2 Dashboard) */
 
 :root {
     --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f1f5f9;
     --card-bg: #ffffff;
+    --sidebar-bg: #212529;
     --text-main: #1e293b;
     --focus-ring: #0d6efd;
 }
@@ -23,6 +24,35 @@ body {
 .sidebar {
     width: 230px;
     flex-shrink: 0;
+    background-color: var(--sidebar-bg);
+    color: #ffffff;
+}
+
+.sidebar-brand {
+    border-color: #495057 !important;
+    color: #ffffff;
+}
+
+.sidebar .nav-pills {
+    background-color: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.72);
+    border-radius: 8px;
+}
+
+.sidebar .nav-link:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.sidebar .nav-link.active {
+    background-color: #0d6efd;
+    color: #ffffff;
 }
 
 .main-content {
@@ -33,6 +63,17 @@ body {
 .progress-thin {
     height: 6px;
 }
+
+.bar-primary { background-color: #0d6efd; }
+.bar-success { background-color: #198754; }
+.bar-danger { background-color: #dc3545; }
+.bar-warning { background-color: #ffc107; }
+
+.badge.theme-success { background-color: #198754; color: #ffffff; }
+.badge.theme-primary { background-color: #0d6efd; color: #ffffff; }
+.badge.theme-info { background-color: #0dcaf0; color: #111827; }
+.badge.theme-warning { background-color: #ffc107; color: #111827; }
+.badge.theme-secondary { background-color: #6c757d; color: #ffffff; }
 
 a:focus-visible,
 button:focus-visible {
@@ -73,14 +114,19 @@ button:focus-visible {
         --focus-ring: #60a5fa;
     }
 
+    body.bg-1 {
+        background-color: var(--page-bg) !important;
+        color: var(--text-main);
+    }
+
     .card,
     .list-group-item {
-        background-color: var(--card-bg);
+        background-color: var(--card-bg) !important;
         color: var(--text-main);
         border-color: #334155;
     }
 
-    .text-secondary {
+    .fg-2 {
         color: #94a3b8 !important;
     }
 }
