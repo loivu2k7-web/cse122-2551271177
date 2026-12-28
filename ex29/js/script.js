@@ -1,4 +1,4 @@
-// Bài 29 - Phân trang dữ liệu sinh viên tương tác (ES6+)
+// Bài 29 - Phân trang dữ liệu sinh viên tương tác (Bootstrap 6 & ES6+)
 
 const STUDENTS = [
     { id: '2551271177', name: 'Vũ Đức Lợi', cls: '67CNTT1', score: 8.8 },
@@ -47,7 +47,7 @@ const renderTable = (page) => {
 
     tbody.innerHTML = slice.map((sv, idx) => {
         const passed = sv.score >= 6.0;
-        const badgeClass = passed ? 'text-bg-success' : 'text-bg-warning';
+        const badgeTheme = passed ? 'theme-success' : 'theme-warning';
         const statusText = passed ? 'Đạt' : 'Thi lại';
         return `<tr>
             <td>${start + idx + 1}</td>
@@ -55,7 +55,7 @@ const renderTable = (page) => {
             <td>${sv.name}</td>
             <td>${sv.cls}</td>
             <td class="text-center fw-semibold">${sv.score.toFixed(1)}</td>
-            <td><span class="badge ${badgeClass}">${statusText}</span></td>
+            <td><span class="badge ${badgeTheme}">${statusText}</span></td>
         </tr>`;
     }).join('');
 
