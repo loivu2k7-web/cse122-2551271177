@@ -1,10 +1,11 @@
-/* Bài 28 - Carousel & Tabs (Bootstrap 6) */
+/* Bài 28 - Carousel & Tabs (Bootstrap 6.0.0-alpha.2) */
 
 :root {
     --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     --page-bg: #f8fafc;
     --panel-bg: #ffffff;
     --text-main: #1e293b;
+    --brand-primary: #0d6efd;
     --focus-ring: #0d6efd;
 }
 
@@ -15,15 +16,129 @@ body {
     min-height: 100vh;
 }
 
+.fg-primary {
+    color: var(--brand-primary);
+}
+
+.carousel {
+    position: relative;
+}
+
+.carousel-inner {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.carousel-item {
+    display: none;
+    position: relative;
+}
+
+.carousel-item.active {
+    display: block;
+}
+
 .slide-img {
     height: 340px;
     object-fit: cover;
 }
 
 .caption-glass {
-    background: rgba(0, 0, 0, 0.52);
+    position: absolute;
+    left: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    width: min(86%, 560px);
+    text-align: center;
+    background: rgba(0, 0, 0, 0.58);
+    color: #ffffff;
     border-radius: 10px;
     padding: 12px 18px;
+}
+
+.carousel-indicators {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 8px;
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.carousel-indicators button {
+    width: 26px;
+    height: 4px;
+    border: none;
+    border-radius: 999px;
+    background-color: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    padding: 0;
+}
+
+.carousel-indicators button.active {
+    background-color: #ffffff;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 3;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.45);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.carousel-control-prev { left: 14px; }
+.carousel-control-next { right: 14px; }
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background-color: rgba(0, 0, 0, 0.72);
+}
+
+.nav-pills {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.nav-pills .nav-link {
+    border-radius: 8px;
+    padding: 8px 18px;
+    border: none;
+    background: transparent;
+    color: var(--brand-primary);
+    cursor: pointer;
+}
+
+.nav-pills .nav-link.active {
+    background-color: var(--brand-primary);
+    color: #ffffff;
+}
+
+.tab-pane {
+    display: none;
+}
+
+.tab-pane.active {
+    display: block;
 }
 
 button:focus-visible {
@@ -57,7 +172,13 @@ button:focus-visible {
         --page-bg: #0f172a;
         --panel-bg: #1e293b;
         --text-main: #e2e8f0;
+        --brand-primary: #60a5fa;
         --focus-ring: #60a5fa;
+    }
+
+    body.bg-1 {
+        background-color: var(--page-bg) !important;
+        color: var(--text-main);
     }
 
     .tab-content {
@@ -66,11 +187,16 @@ button:focus-visible {
         color: var(--text-main);
     }
 
-    .text-primary {
-        color: #60a5fa !important;
-    }
-
     .nav-pills .nav-link:not(.active) {
         color: #93c5fd;
+    }
+
+    .nav-pills .nav-link.active {
+        background-color: #2563eb;
+        color: #ffffff;
+    }
+
+    .fg-2 {
+        color: #94a3b8 !important;
     }
 }
