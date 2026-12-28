@@ -1,0 +1,23 @@
+{
+  "name": "cse122-2551271177-ex29",
+  "version": "1.0.0",
+  "description": "Bài 29 - Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6 - CSE122)",
+  "private": true,
+  "author": "Vũ Đức Lợi (2551271177)",
+  "license": "MIT",
+  "scripts": {
+    "start": "npx --yes serve .",
+    "dev": "npx --yes live-server --port=5500"
+  },
+  "keywords": [
+    "html5",
+    "css3",
+    "bootstrap6",
+    "javascript",
+    "pagination",
+    "cse122"
+  ],
+  "dependencies": {
+    "bootstrap": "^5.3.3"
+  }
+}
