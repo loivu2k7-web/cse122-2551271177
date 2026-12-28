@@ -2,7 +2,7 @@
 
 ## Giới thiệu
 
-Repository lưu trữ toàn bộ bài thực hành môn **Phát triển web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU), gồm 4 chương từ HTML5 cơ bản, JavaScript tương tác, CSS3 hiện đại đến Bootstrap 5.
+Repository lưu trữ toàn bộ bài thực hành môn **Phát triển web cơ bản (CSE122)** — Trường Đại học Thủy lợi (TLU), gồm 4 chương từ HTML5 cơ bản, JavaScript tương tác, CSS3 hiện đại đến Bootstrap 6.
 
 Mỗi bài là một dự án độc lập đặt trong thư mục `exNN/`, tuân thủ chuẩn cấu trúc tệp tiếng Anh (`index.html`, `css/style.css`, `js/script.js`, `images/`, `screenshots/`, `README.md`), sử dụng thẻ HTML5 ngữ nghĩa, biến CSS `:root`, giao diện Responsive và hỗ trợ Dark Mode.
 
@@ -15,7 +15,7 @@ cse122-2551271177/
 ├── ex01/ … ex11/      # Chương 1 – HTML5 cơ bản
 ├── ex12/ … ex17/      # Chương 2 – Lập trình tương tác với JavaScript
 ├── ex18/ … ex24/      # Chương 3 – CSS3 hiện đại: Bố cục & Hiệu ứng nâng cao
-└── ex25/ … ex30/      # Chương 4 – Thiết kế giao diện Responsive với Bootstrap 5
+└── ex25/ … ex30/      # Chương 4 – Thiết kế giao diện Responsive với Bootstrap 6
 ```
 
 ## Danh sách bài thực hành (Bài 12 – Bài 30)
@@ -43,7 +43,7 @@ cse122-2551271177/
 | 23 | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | [ex23](ex23/) |
 | 24 | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | [ex24](ex24/) |
 
-### Chương 4 — Thiết kế giao diện Responsive với Bootstrap 5
+### Chương 4 — Thiết kế giao diện Responsive với Bootstrap 6
 
 | Bài | Nội dung | Thư mục |
 |---|---|---|
