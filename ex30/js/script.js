@@ -1,4 +1,4 @@
-// Bài 30 - Tương tác menu sidebar và nút xuất báo cáo (ES6+)
+// Bài 30 - Tương tác menu sidebar và nút xuất báo cáo (Bootstrap 6 & ES6+)
 
 const adminNav = document.getElementById('admin-nav');
 const pageTitle = document.getElementById('page-title');
@@ -11,12 +11,10 @@ adminNav.addEventListener('click', (event) => {
     event.preventDefault();
 
     adminNav.querySelectorAll('.nav-link').forEach((item) => {
-        item.classList.remove('active', 'text-white');
-        item.classList.add('text-white-50');
+        item.classList.remove('active');
     });
 
-    link.classList.add('active', 'text-white');
-    link.classList.remove('text-white-50');
+    link.classList.add('active');
     pageTitle.textContent = link.textContent.trim();
 });
 
