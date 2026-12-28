@@ -1,7 +1,7 @@
 {
   "name": "cse122-2551271177-ex25",
   "version": "1.0.0",
-  "description": "Bài 25 - Trang du lịch với Bootstrap 5 Navbar và Grid (CSE122)",
+  "description": "Bài 25 - Trang du lịch với Navbar & Grid (Bootstrap 6 - CSE122)",
   "private": true,
   "author": "Vũ Đức Lợi (2551271177)",
   "license": "MIT",
@@ -12,7 +12,8 @@
   "keywords": [
     "html5",
     "css3",
-    "bootstrap5",
+    "bootstrap6",
+    "javascript",
     "responsive",
     "cse122"
   ],
